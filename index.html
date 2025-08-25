@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For My Jaan ❤️</title>
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="A tiny romantic website for my long‑distance love." />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <header class="hero">
+    <h1>Happy Birthday, Meri Jaan 🎂❤️</h1>
+    <p class="typewriter">
+      Jo mere har waqt mein saath rehti hai, anxiety mein bhi mera haath nahi chhodti…
+    </p>
+    <div class="cta-row">
+      <button id="surpriseBtn" class="btn primary">Click for a Surprise ✨</button>
+      <button id="playSong" class="btn ghost" aria-pressed="false">Play Our Song 🎵</button>
+    </div>
+    <audio id="song" preload="none">
+      <!-- Replace this with your song file in /assets/music/your-song.mp3 -->
+      <source src="assets/music/your-song.mp3" type="audio/mpeg">
+    </audio>
+  </header>
+
+  <main>
+    <section class="section cards">
+      <h2>Our Little Story 🎬</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Fate’s First Scene</h3>
+          <p>Bhagwat mein pehli baar jab hum mile… aankhon se hi zikr hua, aur pyaar shuru. God ka perfect plan. ✨</p>
+        </article>
+        <article class="card">
+          <h3>My Safe Place</h3>
+          <p>Jab bhi mujhe anxiety hoti hai, tum meri sukoon ho—mera background music, meri strength. 🤍</p>
+        </article>
+        <article class="card">
+          <h3>Forever Promise</h3>
+          <p>Main kabhi tumhara saath nahi chhorunga. Hero–heroine waala wada. Bas hum, hamesha. ♾️</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery">
+      <h2>Hamari Yaadein 📷</h2>
+      <div class="grid">
+        <img src="assets/images/us-1.jpg" alt="Us — moment 1">
+        <img src="assets/images/us-2.jpg" alt="Us — moment 2">
+        <img src="assets/images/us-3.jpg" alt="Us — moment 3">
+      </div>
+     
+    </section>
+
+    <section class="section timeline">
+      <h2>Timeline ⏳</h2>
+      <ol class="steps">
+        <li><span>Bhagwat — First Look</span><small> Do dil, ek nazar, ek kahani.</small></li>
+        <li><span>Late‑night Calls</span><small> Hansi, baatein, aur endless inside jokes.</small></li>
+        <li><span>Anxiety to Aaram</span><small> Tumhara “I’m here” = mera sukoon.</small></li>
+        <li><span>Forever Plans</span><small>Hero × Heroine = Happily Ever After.</small></li>
+      </ol>
+    </section>
+
+    <section class="section letter">
+      <h2>Open Letter 💌</h2>
+      <div class="paper">
+        <p>Meri jaan, tum meri kahani ka sabse pyaara chapter ho. Aaj, kal, hamesha — I love you the most. 
+        Tum meri blessing ho, aur main hamesha tumhara saath dunga. — Your Filmy Hero 💖</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ just for you • <span id="year"></span></p>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="close" aria-label="Close">×</button>
+      <h3>Surprise! 🌟</h3>
+      <p>Yeh sab God ka plan tha — tum aur main. Aaj se har din, main tumhe aur zyada pyaar karunga. 
+      Tum meri happy ending bhi ho, aur meri nayi beginning bhi. ♾️</p>
+      <button id="confettiBtn" class="btn primary">Shower of Love 🎉</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
